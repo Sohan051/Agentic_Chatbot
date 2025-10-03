@@ -1,0 +1,13 @@
+prefix=C:/Users/sohan/Documents/GenAI/Project 1 ChatBot/venv/Library
+exec_prefix=C:/Users/sohan/Documents/GenAI/Project 1 ChatBot/venv/Library
+libdir=C:/Users/sohan/Documents/GenAI/Project 1 ChatBot/venv/Library/lib
+sharedlibdir=C:/Users/sohan/Documents/GenAI/Project 1 ChatBot/venv/Library/lib
+includedir=C:/Users/sohan/Documents/GenAI/Project 1 ChatBot/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
